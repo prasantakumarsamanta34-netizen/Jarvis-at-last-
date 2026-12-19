@@ -1,0 +1,11 @@
+{
+  "name": "Remix JARVIS",
+  "description": "A highly advanced, voice-interactive AI assistant using Gemini AI with an Arc Reactor HUD and biometric face unlock.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
